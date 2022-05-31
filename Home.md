@@ -1,3 +1,3 @@
 Welcome to the great-watch wiki!
 
-[Here](https://github.com/joshsalcido/great-watch/wiki/MVP-List)
+[Feature List](https://github.com/joshsalcido/great-watch/wiki/MVP-List)
