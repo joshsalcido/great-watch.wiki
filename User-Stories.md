@@ -34,6 +34,7 @@
 
 Acceptance Criteria:
 
+- The user can click a link to view the movie page.
 - When the user browses to the movie page, a div containing reviews is displayed on the same page.
 
 
