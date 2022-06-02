@@ -30,6 +30,8 @@
 
 ## Read
 
+### Movies/Reviews
+
 - As a user, I want to be able to see a movie and it's details along with reviews on a page.
 
 Acceptance Criteria:
@@ -40,6 +42,8 @@ Acceptance Criteria:
 - The page displays a button that lets users add the movie to a shelf of their choice
 
 ## Create
+
+### Reviews
 
 - As a user, I want to be able to post a new review for movies I have seen.
 
@@ -55,6 +59,8 @@ Acceptance Criteria:
 
 ----------------------------------------------------------------------------------------
 
+### Shelves
+
 - As a user, I want to be able to create custom shelves for movies
 
 Acceptance Criteria:
@@ -65,6 +71,8 @@ Acceptance Criteria:
 - User can have as many movies in a shelf as they like
 
 ## Update
+
+### Reviews
 
 - As a user, I want to be able to update a review I have posted
 
@@ -77,6 +85,8 @@ Acceptance criteria:
 
 ----------------------------------------------------------------------------
 
+### Shelves
+
 - As a user, I want to be able to update shelves that I create
 
 Acceptance criteria:
@@ -86,6 +96,8 @@ Acceptance criteria:
 - User can delete the shelf
 
 ## Delete
+
+### Reviews
 
 - As a user, I want to be able to delete reviews I have left on a movie
 
@@ -97,6 +109,8 @@ Acceptance criteria:
 - The page will allow a user to create another new review
 
 ------------------------------------------------------------------------------------
+
+### Shelves
 
 - As a user, I want to be able to delete shelves from my list of shelves
 
