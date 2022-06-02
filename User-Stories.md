@@ -41,6 +41,17 @@ Acceptance Criteria:
 - The movie page displays an average user rating for the movie
 - The page displays a button that lets users add the movie to a shelf of their choice
 
+-----------------------------------------------------------------------------------
+
+### Shelves
+
+- As a user, I want to see my movie shelves displayed on a page and navigate between them
+
+Acceptance Criteria:
+
+- User can see all their shelves displayed on the page
+- User can navigate between each shelf to view their contents
+
 ## Create
 
 ### Reviews
