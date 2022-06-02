@@ -28,6 +28,15 @@
 
 ### Demo User 
 
+## Read
+
+- As a user, I want to navigate to a page that displays reviews on a movie I want to watch.
+
+Acceptance Criteria:
+
+- When the user browses to the movie page, a div containing reviews is displayed on the same page.
+
+
 
 
 
