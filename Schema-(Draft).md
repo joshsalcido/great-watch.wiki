@@ -1,1 +1,1 @@
-![](https://imgur.com/a/I7DMgHt)
+[Updated Schema Draft](https://dbdiagram.io/d/62969ee454ce263527373199)
