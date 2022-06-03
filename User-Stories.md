@@ -52,6 +52,24 @@ Acceptance Criteria:
 - User can see all their shelves displayed on the page
 - User can navigate between each shelf to view their contents
 
+----------------------------------------------------------------------------------
+
+### Categories
+
+- As a user I want to be able to view movies by their genre or category.
+
+Acceptance Criteria:
+- ???
+
+---------------------------------------------------------------------------------
+
+### Ratings
+
+- As a user I want to see a rating that will give me a quick idea of how many people liked a movie.
+
+Acceptance Criteria:
+- An average rating score appears on the same page as a movie and it's reviews.
+
 ## Create
 
 ### Reviews
@@ -63,7 +81,6 @@ Acceptance Criteria:
 - The movie page displays an option to post a review for other user to see.
 - The new review is posted without having to refresh the page.
 - A create button will reveal a form with fields for new review.
-- A user can rate the movie out of 5
 - The form will display errors for the user when form validation criteria is not met.
 - A cancel button will hide the review form
 - A user can create one review per movie
@@ -80,6 +97,18 @@ Acceptance Criteria:
 - Shelves are populated with movies users add via "add movie" button
 - User can name the shelf whatever they like
 - User can have as many movies in a shelf as they like
+
+---------------------------------------------------------------------------------
+
+### Ratings
+
+- As a user, when I leave a review, I also want to leave a rating on a movie that contributes to
+an average viewer rating on a movie.
+
+Acceptance Criteria:
+- In the review form, users can leave a rating score (out of 5).
+- Each movie's ratings will be calculate to get an average rating score.
+- Rendered as a drop-down option element with 1-5 listed.
 
 ## Update
 
@@ -106,6 +135,26 @@ Acceptance criteria:
 - User can change their shelf name
 - User can delete the shelf
 
+----------------------------------------------------------------------------------
+
+### Categories
+
+- As a user...
+
+Acceptance Criteria:
+-
+
+---------------------------------------------------------------------------------
+
+### Ratings
+
+- As a user I would like to be able to update the ratings in my reviews
+
+Acceptance Criteria:
+- As part of the update review form, option drop-down will also be rendered when the user
+wants to edit their review
+- If the review is deleted by a the user, then the movie's rating score changes (might not be visible)
+
 ## Delete
 
 ### Reviews
@@ -131,6 +180,25 @@ Acceptance criteria:
 - User can delete movies from their shelves
 - When a user deletes a shelf, the page does not need to reload
 - The page will ask the user to confirm their deletion request
+
+----------------------------------------------------------------------------------
+
+### Categories
+
+- As a user ???
+
+Acceptance Criteria:
+- ???
+
+---------------------------------------------------------------------------------
+
+### Ratings
+
+- As a user I would like to be able to delete ratings when my review is deleted
+
+Acceptance Criteria:
+- As an extension of deleting user review, a confirmation of deletion will also remove the user's
+rating and update the rating score.
 
 
 ### Create more for other two features
