@@ -21,7 +21,11 @@ This page displays our home page, as well as a navigation bar with login/signup 
   - GET /
 
 ## /movies
-This page displays all of the movies.
+This page displays all of the movies
 
   - GET /movies
-  - 
+
+## /movies/:movieId
+A page that renders information about a selected movie
+
+  - Get /movies/:movieId
