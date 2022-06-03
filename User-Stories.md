@@ -54,12 +54,12 @@ Acceptance Criteria:
 
 ----------------------------------------------------------------------------------
 
-### Categories
+### Genres
 
-- As a user I want to be able to view movies by their genre or category.
+- As a user I want to be able to view movies by their genre.
 
 Acceptance Criteria:
-- ???
+- A movie page displays a genre along with other information about the movie.
 
 ---------------------------------------------------------------------------------
 
@@ -135,15 +135,6 @@ Acceptance criteria:
 - User can change their shelf name
 - User can delete the shelf
 
-----------------------------------------------------------------------------------
-
-### Categories
-
-- As a user...
-
-Acceptance Criteria:
--
-
 ---------------------------------------------------------------------------------
 
 ### Ratings
@@ -181,15 +172,6 @@ Acceptance criteria:
 - When a user deletes a shelf, the page does not need to reload
 - The page will ask the user to confirm their deletion request
 
-----------------------------------------------------------------------------------
-
-### Categories
-
-- As a user ???
-
-Acceptance Criteria:
-- ???
-
 ---------------------------------------------------------------------------------
 
 ### Ratings
@@ -199,9 +181,6 @@ Acceptance Criteria:
 Acceptance Criteria:
 - As an extension of deleting user review, a confirmation of deletion will also remove the user's
 rating and update the rating score.
-
-
-### Create more for other two features
 
 
 
