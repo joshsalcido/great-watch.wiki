@@ -16,7 +16,12 @@ This page displays a signup form.
   - POST /signup
 
 ## /
-This page displays our home page, as well as a navigation bar with login/signup or logout buttons. Each FauxTweet has an update and delete button if it belongs to the currently logged in user. Logged in users can FauxLike the FauxTweets on this page.
+This page displays our home page, as well as a navigation bar with login/signup or logout buttons. Logged in users can add movies into their shelves and add reviews.
 
   - GET /
-  - POST /
+
+## /movies
+This page displays all of the movies.
+
+  - GET /movies
+  - 
