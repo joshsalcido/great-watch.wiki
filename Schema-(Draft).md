@@ -1,1 +1,1 @@
-[Schema (Draft)](blob:https://dbdiagram.io/ef137bb5-8060-46a9-af55-ebe741256166)
+![](https://imgur.com/a/I7DMgHt)
