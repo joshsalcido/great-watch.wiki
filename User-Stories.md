@@ -40,6 +40,7 @@ Acceptance Criteria:
 - When the user browses to the movie page, the movie's details and reviews other users have posted are rendered.
 - The movie page displays an average user rating for the movie
 - The page displays a button that lets users add the movie to a shelf of their choice
+- If the movie has no reviews, display a message ('This movie hasn't been reviewed yet. Be the first one to review it!')
 
 -----------------------------------------------------------------------------------
 
@@ -69,6 +70,7 @@ Acceptance Criteria:
 
 Acceptance Criteria:
 - An average rating score appears on the same page as a movie and it's reviews.
+- If a movie has no user ratings, display a message ('No one has rated this movie yet. Be the first to rate it!')
 
 ## `Create`
 
