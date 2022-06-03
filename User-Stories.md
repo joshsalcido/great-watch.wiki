@@ -1,6 +1,6 @@
 # User Stories
 
-## Users
+## `Users`
 
 ### Sign Up
 
@@ -70,7 +70,7 @@ Acceptance Criteria:
 Acceptance Criteria:
 - An average rating score appears on the same page as a movie and it's reviews.
 
-## Create
+## `Create`
 
 ### Reviews
 
@@ -110,7 +110,7 @@ Acceptance Criteria:
 - Each movie's ratings will be calculate to get an average rating score.
 - Rendered as a drop-down option element with 1-5 listed.
 
-## Update
+## `Update`
 
 ### Reviews
 
@@ -155,7 +155,7 @@ Acceptance Criteria:
 wants to edit their review
 - If the review is deleted by a the user, then the movie's rating score changes (might not be visible)
 
-## Delete
+## `Delete`
 
 ### Reviews
 
