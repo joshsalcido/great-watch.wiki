@@ -1,1 +1,1 @@
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/62969ee454ce263527373199'> </iframe>
+[Schema (Draft)](blob:https://dbdiagram.io/ef137bb5-8060-46a9-af55-ebe741256166)
