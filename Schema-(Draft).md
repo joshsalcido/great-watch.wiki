@@ -1,4 +1,4 @@
-[Updated Schema Draft](https://dbdiagram.io/d/62969ee454ce263527373199)
+[Updated Schema Draft](https://dbdiagram.io/d/629ebfc954ce263527709e59)
 
 Schema proposed associations:
 
@@ -13,8 +13,6 @@ Movie belongsToMany shelves
 Review belongsToMany movies\
 Review belongsToMany users\
 Review hasOne rating
-
-Genre belongsTo movie
 
 Shelf belongsToMany users\
 Shelf hasMany movies
