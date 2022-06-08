@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/96600317/172528814-67c6bea0-0403-41af-9c8c-a6b89593c434.png)
+![Copy of watch_this_schema](https://user-images.githubusercontent.com/96600317/172528923-7c420932-eb5b-4e71-bd8b-3a86840df2e6.png)
+
 
 [Updated Schema Draft](https://dbdiagram.io/d/629ebfc954ce263527709e59)
 
