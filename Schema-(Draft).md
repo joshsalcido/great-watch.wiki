@@ -2,19 +2,14 @@
 
 Schema proposed associations:
 
-User hasMany shelves\
-User hasMany reviews
+Users hasMany shelves
+Users hasMany reviews
 
-Movie hasOne genre\
-Movie hasOne rating\
-Movie hasMany reviews\
-Movie belongsToMany shelves
+Movies hasMany reviews
+Movies belongsToMany movieShelves
 
-Review belongsToMany movies\
-Review belongsToMany users\
-Review hasOne rating
+Reviews belongsTo movies
+Reviews belongsTo users
 
-Shelf belongsToMany users\
-Shelf hasMany movies
-
-Rating belongsTo movie
+Shelves belongsTo users
+Shelves belongsToMany movieShelves
