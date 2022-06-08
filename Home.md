@@ -6,7 +6,7 @@ List of features needed for the minimum viable product, MVP
 ## [User Stories and Acceptance Criteria](https://github.com/joshsalcido/great-watch/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema](https://github.com/joshsalcido/great-watch/wiki/Schema-(Draft))
+## [Database Schema](https://github.com/joshsalcido/great-watch/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 ## [API Documentation](https://github.com/joshsalcido/great-watch/wiki/API-Documentation)
