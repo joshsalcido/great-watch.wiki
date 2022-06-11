@@ -55,15 +55,6 @@ Acceptance Criteria:
 
 ----------------------------------------------------------------------------------
 
-### Genres
-
-- As a user I want to be able to view movies by their genre.
-
-Acceptance Criteria:
-- A movie page displays a genre along with other information about the movie.
-
----------------------------------------------------------------------------------
-
 ### Ratings
 
 - As a user I want to see a rating that will give me a quick idea of how many people liked a movie.
