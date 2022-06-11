@@ -14,21 +14,17 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST` /movies/:id  (Posts a new review)
   * `PUT/PATCH` /movies/:id/
 
-* A logged in user may read their own reviews/ratings
-  * `GET` /users/:id
-
-## Genres
-
-* A logged in user may read lists of movies by genre
-  * `GET` /movies/:genreId (renders a list of movies by their genre ID)
+* A logged in user may read their own reviews/ratings (This feature appears on movie pages and shelf pages)
+  * `GET` /movies/:id
+  * `GET` /shelves/:id
 
 ## Shelves
 
 * A logged in user can see their shelves displayed on their profile page
-  * `GET` /user/:id
+  * `GET` /shelves/:id
 
 * A logged in user may read the contents of shelves they have created
-  * `GET` /user/:id/shelves
+  * `GET` /shelves
 
 
 ## Movie Shelves
