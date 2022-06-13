@@ -12,7 +12,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in user may read, add, edit and delete reviews/ratings
   * `POST` /movies/:id  (Posts a new review)
-  * `PUT/PATCH` /movies/:id/
+  * `PUT/PATCH` /movies/:id (Edit with an edit button)
+  * `DELETE` /movies/:id (Delete with a delete button)
 
 * A logged in user may read their own reviews/ratings (This feature appears on movie pages and shelf pages)
   * `GET` /movies/:id
@@ -26,5 +27,8 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may read the contents of shelves they have created
   * `GET` /shelves
 
+* A logged in user may add a movie to a shelf from the movie's page
+  * `POST` /movies/:movieId
 
-## Movie Shelves
+* A logged in user may delete a shelf they have created
+  * `DELETE` /shelves/:shelfId
