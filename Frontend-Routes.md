@@ -28,4 +28,14 @@ This page displays all of the movies
 ## /movies/:movieId
 A page that renders information about a selected movie
 
-  - Get /movies/:movieId
+  - GET /movies/:movieId
+
+## /shelves
+A page that renders all of a signed in user's shelves for storing their favorite movies
+
+  - GET /shelves
+
+## /shelves/:shelfId
+The specific page of a movie shelf that displays information about the shelf
+
+  - GET /shelves/:shelfId
